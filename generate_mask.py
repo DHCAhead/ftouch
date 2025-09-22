@@ -60,7 +60,7 @@ def show_box(box, ax):
     ax.add_patch(plt.Rectangle((x0,y0),w,h,edgecolor='green', facecolor=(0,0,0,0), lw=2))
 
 # 选择要处理的视频
-video_dir='/root/sam2/videos/out'
+video_dir='/root/sam2/videos/out3'
 
 frame_names = [p for p in os.listdir(video_dir) if os.path.splitext(p)[-1] in [".jpg", ".jpeg", ".JPG", ".JPEG"]]
 frame_names.sort(key=lambda p: int(os.path.splitext(p)[0]))
@@ -117,8 +117,6 @@ _, out_obj_ids, out_mask_logits = predictor.add_new_points(
     points=points[1],
     labels=labels[1],
 )
-
-
 
 # 显示结果
 plt.figure(figsize=(9, 6))

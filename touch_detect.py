@@ -3,7 +3,7 @@ import os
 from PIL import Image
 import numpy as np
 
-mask_dir = '/root/sam2/masks'
+mask_dir = '/root/sam2/masks_mediapipe'
 video_output_path = '/root/sam2/output_video.avi'
 frame_rate = 30
 
